@@ -22,7 +22,7 @@ class CartItem:
 class ShoppingCart:
     def __init__(self):
         self.items = []
-
+ini
     def add_product(self, product, quantity):
         self.items.append(CartItem(product, quantity))
 
@@ -80,3 +80,9 @@ cart.add_product(p2, 2)
 cart.add_product(p3, 1)
 
 cart.generate_invoice()
+
+
+
+class Xyz():
+    def __init__(self):
+        pass
